@@ -1,16 +1,27 @@
-## Hi there 👋
+# Diego Toshio Horoiwa
 
-<!--
-**Diego-Toshio/Diego-Toshio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Data Science com foco em Machine Learning, análise de dados
+e aplicação de modelos preditivos em contextos reais de negócio.
 
-Here are some ideas to get you started:
+## Principais Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔹 Aprovação de Empréstimos  
+Modelo de classificação com otimização de threshold para redução de risco de crédito.
+
+🔹 Análise e Modelagem de Diamantes  
+Pipeline completo de EDA + Random Forest + XGBoost + Validação Cruzada.
+
+🔹 Previsão de Preço de Automóveis  
+Comparação entre Regressão Linear, L1/L2 e Rede Neural.
+
+🔹 Diagnóstico de Câncer de Mama  
+Classificação com comparação entre modelo baseline e completo.
+
+## Tecnologias
+
+Python • Pandas • NumPy • Scikit-learn • XGBoost • TensorFlow • SQL
+
+---
+
+Sempre buscando aplicar Machine Learning com foco em generalização,
+interpretação e impacto real no negócio.

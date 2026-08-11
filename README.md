@@ -1,6 +1,6 @@
 # Diego Toshio Horoiwa
 
-Estudante de Data Science com foco em Machine Learning, análise de dados
+Recém graduado em Data Science com foco em Machine Learning, análise de dados
 e aplicação de modelos preditivos em contextos reais de negócio.
 
 ## Principais Projetos
@@ -19,7 +19,7 @@ Classificação com comparação entre modelo baseline e completo.
 
 ## Tecnologias
 
-Python • Pandas • NumPy • Scikit-learn • XGBoost • TensorFlow • SQL
+Python • Pandas • NumPy • Scikit-learn • XGBoost • TensorFlow • SQL • Excel • PowerBI
 
 ---
 
